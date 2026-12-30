@@ -1,0 +1,16 @@
+{
+  "name": "Ta2mly — Fashion Intelligence",
+  "short_name": "Ta2mly",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#FAF9F7",
+  "theme_color": "#171717",
+  "icons": [
+    {
+      "src": "icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
