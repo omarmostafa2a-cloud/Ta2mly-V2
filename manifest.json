@@ -1,7 +1,9 @@
 {
   "name": "Ta2mly \u2014 Fashion Intelligence",
   "short_name": "Ta2mly",
-  "start_url": "./index.html",
+  "description": "AI-powered personal fashion assistant and digital wardrobe.",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#FAF9F7",
   "theme_color": "#171717",
@@ -10,7 +12,13 @@
       "src": "icon.jpg",
       "sizes": "512x512",
       "type": "image/jpeg",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "maskable"
     }
   ]
 }
